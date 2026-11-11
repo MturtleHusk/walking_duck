@@ -1,0 +1,8 @@
+gymnasium>=0.29.0
+pymunk>=6.0.0
+stable-baselines3>=2.0.0
+pygame>=2.5.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+numpy>=1.24.0
+matplotlib>=3.7.0
